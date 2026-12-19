@@ -8,6 +8,12 @@ Tracks **upstream template** changes by date. Maintainers also cut versioned Git
 
 ---
 
+## 2026-12-19
+
+### Added
+
+- Tests for `CorrelationIdFilter` cover header preservation, UUID generation for missing or blank IDs, and MDC cleanup after successful and failed requests.
+
 ## 2026-11-18
 
 ### Fixed
